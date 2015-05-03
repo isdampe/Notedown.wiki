@@ -4,7 +4,7 @@ Because of some specific bugs, I get this message when launcher
 error while loading shared libraries: libudev.so.0: cannot open shared object file: No such file or directory
 ```
 
-## fedora or suse
+## Fedora, Red Hat, CentOS
 `sudo ln -s /usr/lib64/libudev.so.1 /usr/lib64/libudev.so.0`
 
 ## Ubuntu
